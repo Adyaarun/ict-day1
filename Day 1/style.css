@@ -1,0 +1,25 @@
+h2{
+    text-align: center;
+    color: rgb(224, 17, 17);
+    background-color: rgb(43, 205, 226);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+} 
+
+table,th,td{
+    border: 2px solid red;
+
+}
+
+image{
+    height: 40px;
+    width: 70px;
+}
+
+.header1{
+    border: 2px solid rgb(208, 58, 158);
+    background-color: rgb(226, 232, 219);
+    margin: 60px;
+    padding: 40px;
+}
